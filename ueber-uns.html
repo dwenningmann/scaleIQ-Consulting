@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Über uns · ScaleIQ Consulting</title>
+<meta name="description" content="Hinter ScaleIQ Consulting stehen David Wenningmann und Roland Bilger. LeadRadar ist die Engine, die wir dafür gebaut haben — treffsichere B2B-Neukundengewinnung statt kaltem Streufeuer.">
+<meta name="theme-color" content="#0C0C0A">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://scaleiq-consulting.de/ueber-uns.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink:#0C0C0A; --paper:#FAFAF8; --mid:#1A1A18; --muted:#6B6B68; --rule:#E0E0DC; --lime:#C8F135; --lime-d:#8faa24; }
+html { scroll-behavior:smooth; }
+body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--ink); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+/* RADAR LINE */
+.radar-line { position:fixed; left:0; top:0; bottom:0; width:3px; background:linear-gradient(to bottom,var(--lime) 0%,rgba(200,241,53,.3) 40%,transparent 100%); z-index:200; animation:radar-pulse 3s ease-in-out infinite; }
+@keyframes radar-pulse { 0%,100%{opacity:1;} 50%{opacity:.4;} }
+/* NAV */
+nav { position:fixed; top:0; left:0; right:0; z-index:100; height:56px; display:flex; align-items:center; justify-content:space-between; padding:0 48px 0 20px; background:rgba(12,12,10,.96); backdrop-filter:blur(16px); border-bottom:1px solid rgba(200,241,53,.45); }
+.logo-wrap { display:flex; align-items:center; padding-left:16px; text-decoration:none; }
+.nav-right { display:flex; align-items:center; gap:22px; }
+.nav-back { font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:600; letter-spacing:.02em; color:rgba(255,255,255,.75); text-decoration:none; display:inline-flex; align-items:center; gap:7px; transition:color .15s; }
+.nav-back:hover { color:#fff; }
+.nav-cta { height:36px; padding:0 20px; background:var(--lime); color:var(--ink); font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:700; letter-spacing:.04em; text-decoration:none; display:inline-flex; align-items:center; gap:6px; transition:opacity .15s; }
+.nav-cta:hover { opacity:.85; }
+.nav-cta-short { display:none; }
+main { padding-top:56px; }
+/* ÜBER-UNS-SEKTION (eure Landing-Klassen) */
+.section-band { display:grid; grid-template-columns:200px 1fr; border-bottom:1px solid var(--rule); }
+.band-l { padding:36px 40px; border-right:1px solid var(--rule); font-size:10px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); display:flex; align-items:center; }
+.band-r { padding:36px 48px; font-family:'Space Grotesk',sans-serif; font-size:clamp(18px,2.2vw,26px); font-weight:700; letter-spacing:-.02em; color:var(--ink); line-height:1.1; }
+.dark-band { background:var(--ink); padding:48px; border-bottom:1px solid var(--rule); }
+.dark-band h3 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.4vw,40px); font-weight:700; letter-spacing:-.03em; line-height:1.05; color:#fff; }
+.dark-band h3 .lime { color:var(--lime); }
+.dark-band p { font-size:15px; color:rgba(255,255,255,.55); line-height:1.75; max-width:720px; margin-top:18px; }
+.copilot-grid { display:grid; grid-template-columns:repeat(3,1fr); }
+.copilot-step { padding:40px 40px; border-right:1px solid var(--rule); }
+.copilot-step:last-child { border-right:none; }
+.copilot-num { font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700; color:var(--lime-d); letter-spacing:.12em; margin-bottom:14px; }
+.copilot-h { font-family:'Space Grotesk',sans-serif; font-size:19px; font-weight:700; color:var(--ink); letter-spacing:-.02em; margin-bottom:8px; }
+.copilot-p { font-size:13.5px; color:var(--muted); line-height:1.7; }
+.cta-band { background:var(--ink); padding:40px 48px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; border-bottom:1px solid var(--rule); }
+.cta-band .t { font-family:'Space Grotesk',sans-serif; font-size:clamp(18px,2.4vw,26px); font-weight:700; color:#fff; letter-spacing:-.02em; line-height:1.2; }
+.cta-band .t span { color:var(--lime); }
+.cta-band a { height:50px; padding:0 28px; background:var(--lime); color:var(--ink); font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:8px; white-space:nowrap; transition:opacity .15s; }
+.cta-band a:hover { opacity:.85; }
+.lead-block { padding:32px 48px; border-bottom:1px solid var(--rule); }
+.lead-block p { font-size:15px; color:var(--muted); line-height:1.8; max-width:820px; }
+.lead-block p strong { color:var(--ink); font-weight:600; }
+.story { padding:40px 48px; border-bottom:1px solid var(--rule); }
+.story p { font-size:14.5px; color:#39392f; line-height:1.78; max-width:820px; margin-bottom:16px; }
+.story p:last-child { margin-bottom:0; }
+.story p strong { color:var(--ink); font-weight:600; }
+.story .pull { border-left:3px solid var(--lime); padding:4px 0 4px 18px; margin:6px 0 18px; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:18px; line-height:1.4; color:var(--ink); max-width:820px; }
+.team-grid { display:grid; grid-template-columns:1fr 1fr; }
+.member { padding:40px 48px; border-right:1px solid var(--rule); }
+.member:last-child { border-right:none; }
+.member .top { display:flex; align-items:center; gap:16px; margin-bottom:16px; }
+.avatar { width:56px; height:56px; border-radius:50%; background:var(--mid); color:var(--lime); font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:19px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.member .nm { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:18px; letter-spacing:-.02em; color:var(--ink); }
+.member .ro { font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--lime-d); margin-top:4px; }
+.member .desc { font-size:14px; color:var(--muted); line-height:1.7; }
+/* FOOTER */
+footer { padding:22px 48px 22px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:11px; color:var(--muted); border-top:1px solid var(--rule); }
+.footer-logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:14px; color:var(--ink); padding-left:16px; }
+.footer-logo b { color:var(--lime-d); }
+.footer-logo span { font-size:9px; letter-spacing:.15em; color:var(--muted); display:block; margin-top:1px; }
+footer a { color:var(--muted); text-decoration:none; font-size:11px; transition:color .15s; }
+footer a:hover { color:var(--ink); }
+@media (max-width:860px) {
+  .radar-line { display:none; }
+  nav { padding:0 12px; gap:8px; }
+  .logo-wrap img { height:28px; }
+  .nav-back span.full { display:none; }
+  .nav-cta { font-size:11px; padding:0 14px; height:32px; }
+  .nav-cta-short { display:inline; } .nav-cta-full { display:none; }
+  .section-band { grid-template-columns:1fr; }
+  .band-l { padding:14px 20px; border-right:none; border-bottom:1px solid var(--rule); }
+  .band-r { padding:14px 20px; font-size:18px; }
+  .dark-band { padding:32px 20px; }
+  .lead-block, .story { padding:24px 20px; }
+  .copilot-grid { grid-template-columns:1fr; }
+  .copilot-step { border-right:none; border-bottom:1px solid var(--rule); padding:26px 20px; }
+  .copilot-step:last-child { border-bottom:none; }
+  .team-grid { grid-template-columns:1fr; }
+  .member { border-right:none; border-bottom:1px solid var(--rule); padding:28px 20px; }
+  .member:last-child { border-bottom:none; }
+  .cta-band { padding:28px 20px; } .cta-band a { width:100%; justify-content:center; }
+  footer { padding:16px 20px; flex-direction:column; gap:8px; text-align:center; }
+}
+</style>
+</head>
+<body>
+<div class="radar-line"></div>
+
+<!-- NAV — Logo + Rücklink führen zur Startseite -->
+<nav>
+  <a href="/" class="logo-wrap" aria-label="Zur Startseite">
+    <img src="scaleiq-logo.png" alt="ScaleIQ Consulting" style="height:34px;width:auto;display:block;">
+  </a>
+  <div class="nav-right">
+    <a href="/" class="nav-back">← <span class="full">Zur&nbsp;</span>Startseite</a>
+    <a href="/#kontakt" class="nav-cta"><span class="nav-cta-full">Demo mit Dossiers bestellen</span><span class="nav-cta-short">Demo bestellen</span> →</a>
+  </div>
+</nav>
+
+<main>
+<section id="ueber-uns" style="border-bottom:1px solid var(--rule);">
+  <div class="section-band">
+    <div class="band-l">Über uns</div>
+    <div class="band-r">Zwei Welten. Ein Ziel.<br>Treffsichere B2B-Kunden<br>statt kaltem Streufeuer.</div>
+  </div>
+
+  <div class="lead-block">
+    <p>Hinter <strong>ScaleIQ Consulting</strong> stehen David Wenningmann und Roland „Roli" Bilger — zwei Unternehmer, die aus der Praxis kommen und eine gemeinsame Überzeugung teilen: B2B-Akquise darf sich weder für den Vertrieb nach Blindflug noch für den Entscheider nach Massenwerbung anfühlen.</p>
+    <p style="margin-top:16px;font-size:14px;color:var(--ink);"><strong>ScaleIQ Consulting</strong> ist unser Unternehmen. <strong style="color:var(--lime-d);">LeadRadar</strong> ist die Engine, die wir dafür gebaut haben — die Software, die den Markt scannt, recherchiert und jede Ansprache vorbereitet.</p>
+  </div>
+
+  <div class="story">
+    <p><strong>Unsere Geschichte: Vom ersten Prototyp bis zum Volltreffer.</strong> Kennengelernt haben wir uns nicht im Konferenzraum, sondern mitten im operativen Tagesgeschäft: Drei bis vier Jahre lang haben wir gemeinsam Kampagnen und Aktionen für Top Sports entwickelt und umgesetzt. Dabei zeigte sich schnell, dass wir nicht nur menschlich und vom Tempo her auf einer Wellenlänge liegen, sondern uns fachlich exakt ergänzen — Roli mit seinem tiefen Gespür für Marken, Kommunikation und Außenwirkung, David mit seiner Leidenschaft für digitale Systeme und Automatisierung.</p>
+    <div class="pull">Irgendwann war klar: Wir wollen gemeinsam etwas Eigenes aufbauen.</div>
+    <p>Unser erster Prototyp war eine selbst entwickelte Analyse-Engine, die Unternehmenswebsites automatisch auf SEO-, DSGVO- und Marketing-Potenziale prüfte und daraus direkt konkrete Verbesserungsvorschläge formulierte. Technisch funktionierte das System auf Anhieb — bis wir uns als Unternehmer eine ehrliche Frage stellten: Was passiert, wenn wir genau das verkaufen? Wir hätten uns ein klassisches Agentur-Hamsterrad gebaut: mehr Projekte, mehr manuelle Umsetzung, mehr Zeit gegen Geld.</p>
+    <p>Also drückten wir den Reset-Knopf und schauten uns an, was wir da eigentlich gebaut hatten: eine intelligente Maschine, die den Markt scannt, Unternehmen versteht und erkennt, wer genau jetzt welchen Bedarf hat. Und was ist das eine Thema, das fast jeden Geschäftsführer beschäftigt? Nicht die nächste neue Schriftart auf der Website — sondern verlässliche, qualifizierte B2B-Leads, ohne dass der eigene Vertrieb im Nebel stochert.</p>
+    <p>Aus Roli's Agentur Bilger Design und diesem Prototyp wurde <strong>ScaleIQ Consulting</strong> — und daraus bauten wir <strong style="color:var(--lime-d);">LeadRadar</strong>, unsere Engine: die Verbindung aus technologischer Markt-Intelligence und treffsicherer B2B-Kommunikation. Mit ihr liefern wir heute für unsere Kunden fertige Dossiers statt bloßer Adresslisten.</p>
+  </div>
+
+  <div class="section-band">
+    <div class="band-l">Das Team</div>
+    <div class="band-r">Warum wir als<br>Team funktionieren.</div>
+  </div>
+  <div class="team-grid">
+    <div class="member">
+      <div class="top">
+        <div class="avatar">DW</div>
+        <div>
+          <div class="nm">David Wenningmann</div>
+          <div class="ro">Technologie · Daten · Automatisierung</div>
+        </div>
+      </div>
+      <p class="desc">David baut die Engine hinter den Kulissen — LeadRadar. Sein Fokus liegt auf signalbasierter Markt-Intelligence, automatisierter Datenanreicherung und skalierbaren Systemen, die relevante Kaufsignale in Echtzeit erkennen — bevor der Wettbewerb überhaupt anklopft.</p>
+    </div>
+    <div class="member">
+      <div class="top">
+        <div class="avatar">RB</div>
+        <div>
+          <div class="nm">Roland „Roli" Bilger</div>
+          <div class="ro">Kommunikation · Strategie · Markenwirkung</div>
+        </div>
+      </div>
+      <p class="desc">Roli sorgt dafür, dass aus Daten echte Gespräche werden. Mit über zwei Jahrzehnten Erfahrung aus Marketing, Web, Print und Markenführung übersetzt er technische Signale in kurze, respektvolle Botschaften auf Augenhöhe — ganz ohne abgedroschene Verkäufer-Floskeln.</p>
+    </div>
+  </div>
+
+  <div class="dark-band">
+    <h3>Unser Leitbild:<br>der <span class="lime">Wilhelm-Tell</span>-Ansatz.</h3>
+    <p>Klassische Kaltakquise arbeitet oft wie eine Schrotflinte: viel Streuung, wenig Treffer, verbrannte Kontakte. Unser Leitbild ist Wilhelm Tell — der eine, präzise Schuss auf den Apfel.</p>
+  </div>
+  <div class="copilot-grid">
+    <div class="copilot-step">
+      <div class="copilot-num">01 — RICHTIGER ZEITPUNKT</div>
+      <div class="copilot-h">Erst, wenn es passt.</div>
+      <div class="copilot-p">Wir starten erst, wenn ein konkreter, sachlicher Anlass beim Zielunternehmen vorliegt — nicht auf Verdacht.</div>
+    </div>
+    <div class="copilot-step">
+      <div class="copilot-num">02 — RICHTIGER ENTSCHEIDER</div>
+      <div class="copilot-h">Die richtige Person.</div>
+      <div class="copilot-p">Keine Streuverluste, sondern verifizierte Ansprechpartner mit echter Entscheidungskompetenz.</div>
+    </div>
+    <div class="copilot-step">
+      <div class="copilot-num">03 — RICHTIGE BOTSCHAFT</div>
+      <div class="copilot-h">Auf den Punkt.</div>
+      <div class="copilot-p">Persönlich, relevant und auf den Punkt — in den ersten drei Sekunden erkennbar als echter Mehrwert unter Unternehmern.</div>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <div class="t">Wir liefern Bogen, Zielerfassung und Pfeil — <span>Sie konzentrieren sich auf Gespräch und Abschluss.</span></div>
+    <a href="/#kontakt">Demo mit Dossiers bestellen →</a>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Scale<b>IQ</b><span>CONSULTING</span></div>
+  <div>© 2026 ScaleIQ Consulting</div>
+  <div style="display:flex;align-items:center;gap:16px;">
+    <a href="/">Startseite</a>
+    <span style="color:var(--rule);">·</span>
+    <a href="/impressum">Impressum</a>
+    <span style="color:var(--rule);">·</span>
+    <a href="/datenschutz">Datenschutz</a>
+  </div>
+</footer>
+</body>
+</html>

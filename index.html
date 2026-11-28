@@ -46,6 +46,8 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: 56px; di
 .logo-main { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -.02em; color: var(--ink); }
 .logo-main b { color: var(--lime-d); }
 .logo-sub { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 9px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-top: 1px; }
+.nav-link { font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: rgba(255,255,255,.78); text-decoration: none; transition: color .15s; }
+.nav-link:hover { color: #fff; }
 .nav-cta { height: 36px; padding: 0 20px; background: var(--lime); color: var(--ink); font-family: 'Space Grotesk', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: opacity .15s; }
 .nav-cta:hover { opacity: .85; }
 .nav-cta-short { display: none; }
@@ -125,6 +127,7 @@ footer { padding: 22px 48px 22px 20px; display: flex; align-items: center; justi
   .logo-sub { display: none; }
   .logo-wrap img { height: 28px; }
   .nav-welcome { display: none; }
+  .nav-link { display: none; }
   .nav-cta-full { display: none; }
   .nav-cta-short { display: inline; }
   .nav-cta { font-size: 11px; padding: 0 14px; height: 32px; white-space: nowrap; }
@@ -282,6 +285,7 @@ table.cmp tr:last-child td { border-bottom: none; }
     <img src="scaleiq-logo.png" alt="ScaleIQ Consulting" style="height:34px;width:auto;display:block;">
   </a>
   <div style="display:flex;align-items:center;gap:18px;">
+    <a href="ueber-uns.html" class="nav-link">Über uns</a>
     <a href="#kontakt" class="nav-cta"><span class="nav-cta-full">Demo mit Dossiers bestellen</span><span class="nav-cta-short">Demo bestellen</span> →</a>
   </div>
 </nav>
@@ -733,6 +737,8 @@ Max Mustermann</div>
   <div class="footer-logo">Scale<b>IQ</b><span>CONSULTING</span></div>
   <div>© 2026 ScaleIQ Consulting </div>
   <div style="display:flex;align-items:center;gap:16px;">
+    <a href='ueber-uns.html' onmouseout="this.style.color='var(--muted)'" onmouseover="this.style.color='var(--ink)'" style='color:var(--muted);text-decoration:none;font-size:11px;'>Über uns</a>
+    <span style="color:var(--rule);">·</span>
     <a href='/impressum' onmouseout="this.style.color='var(--muted)'" onmouseover="this.style.color='var(--ink)'" style='color:var(--muted);text-decoration:none;font-size:11px;'>Impressum</a>
     <span style="color:var(--rule);">·</span>
     <a href='/datenschutz' onmouseout="this.style.color='var(--muted)'" onmouseover="this.style.color='var(--ink)'" style='color:var(--muted);text-decoration:none;font-size:11px;'>Datenschutz</a>

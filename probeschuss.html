@@ -53,9 +53,10 @@
   .consent a{ color:var(--lime-d); }
   .submit{ width:100%; margin-top:22px; }
   .mini{ font-size:11.5px; color:#8a8a85; margin-top:12px; text-align:center; }
-  .ok{ display:none; text-align:center; padding:10px 0; }
-  .ok h2{ color:#3b6d11; font-size:22px; }
-  .ok p{ font-size:15px; color:#4a5a2e; margin-top:10px; }
+  .ok{ display:none; text-align:center; padding:18px 0; }
+  .ok .ok-tick{ width:48px; height:48px; border-radius:50%; background:var(--lime); color:var(--ink); font-size:26px; font-weight:700; display:flex; align-items:center; justify-content:center; margin:0 auto 16px; }
+  .ok h2{ color:var(--ink); font-size:23px; }
+  .ok p{ font-size:15px; color:#555; margin-top:10px; max-width:40ch; margin-left:auto; margin-right:auto; }
   .proofshot{ background:var(--ink); padding:0 0 10px; }
   .proofshot .cap{ text-align:center; color:var(--lime); font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; padding:26px 24px 0; margin:0; }
   .proofshot img{ display:block; width:100%; height:clamp(240px, 34vw, 480px); object-fit:cover; object-position:center 78%; margin:12px 0 0; }
@@ -97,6 +98,7 @@
 <section class="formsec">
   <div class="wrap">
     <div class="card-form" id="demo">
+      <div id="formView">
       <h2>Demo anfordern</h2>
       <p class="lead-in">Wir melden uns zeitnah pers&ouml;nlich - mit echten Dossiers aus Ihrem Markt.</p>
       <form name="demo-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="demoForm">
@@ -117,9 +119,11 @@
         <button type="submit" class="btn submit">Demo anfordern</button>
         <p class="mini">Ihre Daten nutzen wir ausschlie&szlig;lich f&uuml;r Ihre Anfrage. Kein Spam.</p>
       </form>
+      </div>
       <div class="ok" id="okBox">
-        <h2>Danke - Anfrage ist da.</h2>
-        <p>Wir melden uns zeitnah pers&ouml;nlich mit Ihren Beispiel-Dossiers.</p>
+        <div class="ok-tick">&check;</div>
+        <h2>Vielen Dank f&uuml;r Ihre Anfrage.</h2>
+        <p>Wir melden uns in K&uuml;rze pers&ouml;nlich bei Ihnen - mit echten Beispiel-Dossiers aus Ihrem Markt. Meist noch am selben Werktag.</p>
       </div>
     </div>
   </div>
@@ -141,7 +145,7 @@
     e.preventDefault();
     var data = new URLSearchParams(new FormData(form)).toString();
     fetch('/', { method:'POST', headers:{ 'Content-Type':'application/x-www-form-urlencoded' }, body:data })
-      .then(function(){ form.style.display='none'; document.getElementById('okBox').style.display='block'; document.getElementById('demo').scrollIntoView({behavior:'smooth',block:'center'}); })
+      .then(function(){ document.getElementById('formView').style.display='none'; document.getElementById('okBox').style.display='block'; document.getElementById('demo').scrollIntoView({behavior:'smooth',block:'center'}); })
       .catch(function(){ form.submit(); });
   });
 </script>

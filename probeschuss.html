@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pipeline 2027 - ScaleIQ Consulting</title>
+<meta name="description" content="Recherchierte Entscheider-Dossiers statt Adresslisten. Fordern Sie Ihre kostenlose Demo an." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --lime:#C8F135; --lime-d:#8faa24; --ink:#0C0C0A; --mid:#1A1A18; --rule:#E0E0DC; --paper:#F7F7F4; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3{ font-family:'Space Grotesk',sans-serif; line-height:1.1; letter-spacing:-0.015em; }
+  a{ color:inherit; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+  .hero{ background:var(--ink); color:#fff; padding:26px 0 60px; text-align:center; }
+  .hero img.logo{ height:42px; width:auto; margin:0 auto 40px; display:block; }
+  .eyebrow{ display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--lime); border:1px solid rgba(200,241,53,0.35); border-radius:999px; padding:6px 15px; margin-bottom:24px; }
+  .hero h1{ font-size:clamp(34px,7vw,56px); font-weight:700; }
+  .hero h1 .hl{ color:var(--lime); }
+  .hero p.sub{ margin:22px auto 0; max-width:52ch; font-size:18px; color:#d2d2cd; }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:9px; background:var(--lime); color:var(--ink); font-weight:600; font-size:17px; text-decoration:none; border:none; border-radius:12px; padding:16px 30px; cursor:pointer; font-family:inherit; }
+  .btn:hover{ filter:brightness(1.05); }
+  .hero .cta{ margin-top:32px; }
+  .hero .trust{ margin-top:14px; font-size:13.5px; color:#9a9a95; }
+  .benefits{ padding:52px 0 8px; }
+  .benefits h2{ font-size:clamp(24px,4vw,30px); font-weight:700; text-align:center; max-width:20ch; margin:0 auto 28px; }
+  .blist{ display:flex; flex-direction:column; gap:14px; max-width:520px; margin:0 auto; }
+  .blist .item{ display:flex; gap:13px; align-items:flex-start; font-size:16.5px; }
+  .blist .tick{ flex:none; width:26px; height:26px; border-radius:50%; background:var(--lime); color:var(--ink); font-weight:700; display:flex; align-items:center; justify-content:center; font-size:15px; margin-top:1px; }
+  .blist .item b{ font-weight:600; }
+  .steps{ padding:48px 0 8px; }
+  .steps h2{ font-size:clamp(22px,4vw,28px); font-weight:700; text-align:center; margin-bottom:28px; }
+  .srow{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  @media(max-width:640px){ .srow{ grid-template-columns:1fr; } }
+  .step{ background:#fff; border:1px solid var(--rule); border-radius:14px; padding:20px; text-align:center; }
+  .step .n{ width:34px; height:34px; border-radius:50%; background:var(--ink); color:var(--lime); font-family:'Space Grotesk',sans-serif; font-weight:700; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; }
+  .step h3{ font-size:16px; font-weight:600; margin-bottom:5px; }
+  .step p{ font-size:13.5px; color:#555; }
+  .formsec{ padding:48px 0 64px; }
+  .card-form{ background:#fff; border:1px solid var(--rule); border-radius:18px; padding:30px; max-width:520px; margin:0 auto; box-shadow:0 1px 2px rgba(0,0,0,0.03); }
+  .card-form h2{ font-size:24px; font-weight:700; text-align:center; }
+  .card-form .lead-in{ font-size:14.5px; color:#555; margin:8px 0 22px; text-align:center; }
+  label.fld{ display:block; font-size:12.5px; font-weight:600; color:#333; margin:14px 0 6px; }
+  .req{ color:var(--lime-d); }
+  input[type=text],input[type=email],input[type=tel]{ width:100%; height:48px; padding:0 14px; font-size:15.5px; font-family:inherit; color:var(--ink); background:#fff; border:1px solid var(--rule); border-radius:10px; outline:none; }
+  input:focus{ border-color:var(--lime-d); box-shadow:0 0 0 3px rgba(143,170,36,0.15); }
+  .consent{ display:flex; gap:10px; margin-top:20px; font-size:12.5px; color:#555; line-height:1.5; }
+  .consent input{ margin-top:3px; width:17px; height:17px; accent-color:var(--lime-d); flex:none; }
+  .consent a{ color:var(--lime-d); }
+  .submit{ width:100%; margin-top:22px; }
+  .mini{ font-size:11.5px; color:#8a8a85; margin-top:12px; text-align:center; }
+  .ok{ display:none; text-align:center; padding:10px 0; }
+  .ok h2{ color:#3b6d11; font-size:22px; }
+  .ok p{ font-size:15px; color:#4a5a2e; margin-top:10px; }
+  .proofshot{ background:var(--ink); padding:0; }
+  .proofshot .cap{ text-align:center; color:var(--lime); font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; padding:30px 24px 0; }
+  .proofshot img{ display:block; width:100%; max-width:1280px; height:auto; margin:18px auto 0; }
+  footer{ border-top:1px solid var(--rule); padding:22px 0 34px; font-size:12px; color:#8a8a85; text-align:center; }
+  footer a{ color:#8a8a85; }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="wrap">
+    <img class="logo" src="data:image/png;base64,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" alt="ScaleIQ Consulting" />
+    <span class="eyebrow">Pipeline 2027</span>
+    <h1>2027 beginnt im Januar - <span class="hl">nicht im M&auml;rz.</span></h1>
+    <p class="sub">Wer erst im Februar merkt, dass die Pipeline leer ist, verliert das erste Quartal. Starten Sie jetzt - mit recherchierten Entscheider-Dossiers statt Adresslisten.</p>
+    <div class="cta"><a class="btn" href="#demo">Kostenlose Demo anfordern</a></div>
+    <p class="trust">Echte Beispiel-Dossiers aus Ihrem Markt &middot; kostenlos &middot; unverbindlich</p>
+  </div>
+</section>
+<section class="benefits">
+  <div class="wrap">
+    <h2>Volle Pipeline, w&auml;hrend andere noch recherchieren.</h2>
+    <div class="blist">
+      <div class="item"><span class="tick">&check;</span><span><b>Passende Firmen statt Liste.</b> Recherchierte Unternehmen, die wirklich zu Ihrem Zielkundenprofil passen.</span></div>
+      <div class="item"><span class="tick">&check;</span><span><b>Der richtige Entscheider.</b> Auf der Fachebene - nicht info@ oder die Zentrale.</span></div>
+      <div class="item"><span class="tick">&check;</span><span><b>Fertige Erstansprache.</b> Mit belegtem Anlass &bdquo;warum gerade jetzt&ldquo;. Treffer, nicht Masse.</span></div>
+    </div>
+  </div>
+</section>
+<section class="steps">
+  <div class="wrap">
+    <h2>So l&auml;uft die Aktion</h2>
+    <div class="srow">
+      <div class="step"><div class="n">1</div><h3>Demo anfordern</h3><p>Ein kurzes Formular, eine Minute.</p></div>
+      <div class="step"><div class="n">2</div><h3>Dossiers ansehen</h3><p>Echte Beispiele aus Ihrem Markt.</p></div>
+      <div class="step"><div class="n">3</div><h3>Pipeline f&uuml;llen</h3><p>Gemeinsam, rechtzeitig f&uuml;r Q1.</p></div>
+    </div>
+  </div>
+</section>
+<section class="formsec">
+  <div class="wrap">
+    <div class="card-form" id="demo">
+      <h2>Demo anfordern</h2>
+      <p class="lead-in">Wir melden uns zeitnah pers&ouml;nlich - mit echten Dossiers aus Ihrem Markt.</p>
+      <form name="demo-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="demoForm">
+        <input type="hidden" name="form-name" value="demo-2027" />
+        <p hidden><label>Bitte nicht ausf&uuml;llen: <input name="bot-field" /></label></p>
+        <label class="fld">Name <span class="req">*</span></label>
+        <input type="text" name="name" required autocomplete="name" />
+        <label class="fld">Firma <span class="req">*</span></label>
+        <input type="text" name="firma" required autocomplete="organization" />
+        <label class="fld">E-Mail <span class="req">*</span></label>
+        <input type="email" name="email" required autocomplete="email" />
+        <label class="fld">Telefon (optional)</label>
+        <input type="tel" name="telefon" autocomplete="tel" />
+        <label class="consent">
+          <input type="checkbox" name="einwilligung" required value="ja" />
+          <span>Ja, die ScaleIQ Consulting darf mich zur angefragten Demo und zu passenden Angeboten per E-Mail und Telefon kontaktieren. Widerruf jederzeit mit Wirkung f&uuml;r die Zukunft (z.&nbsp;B. an <a href="mailto:wenningmann@scaleiq-consulting.de">wenningmann@scaleiq-consulting.de</a>). Es gilt die <a href="https://scaleiq-consulting.de/datenschutz" target="_blank" rel="noopener">Datenschutzerkl&auml;rung</a>.</span>
+        </label>
+        <button type="submit" class="btn submit">Demo anfordern</button>
+        <p class="mini">Ihre Daten nutzen wir ausschlie&szlig;lich f&uuml;r Ihre Anfrage. Kein Spam.</p>
+      </form>
+      <div class="ok" id="okBox">
+        <h2>Danke - Anfrage ist da.</h2>
+        <p>Wir melden uns zeitnah pers&ouml;nlich mit Ihren Beispiel-Dossiers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="proofshot">
+  <p class="cap">So sieht ein Treffer aus</p>
+  <img
+    src="treffer-desktop-1440.webp"
+    srcset="treffer-desktop-1440.webp 1440w, treffer-desktop-2880.webp 2880w"
+    sizes="100vw"
+    alt="Beispiel-Treffer in LeadRadar" loading="lazy" />
+</section>
+<footer>
+  ScaleIQ Consulting &middot; Stuttgart &middot; <a href="https://scaleiq-consulting.de/impressum">Impressum</a> &middot; <a href="https://scaleiq-consulting.de/datenschutz">Datenschutz</a>
+</footer>
+<script>
+  var form = document.getElementById('demoForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var data = new URLSearchParams(new FormData(form)).toString();
+    fetch('/', { method:'POST', headers:{ 'Content-Type':'application/x-www-form-urlencoded' }, body:data })
+      .then(function(){ form.style.display='none'; document.getElementById('okBox').style.display='block'; document.getElementById('demo').scrollIntoView({behavior:'smooth',block:'center'}); })
+      .catch(function(){ form.submit(); });
+  });
+</script>
+</body>
+</html>

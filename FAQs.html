@@ -125,7 +125,7 @@
   footer a:hover { color: var(--ink); }
 
   @media (max-width: 680px) {
-    .tiers { grid-template-columns: 1fr; }
+    .tiers { grid-template-columns: 1fr !important; }
     .cmp thead { display: none; }
     .cmp, .cmp tbody, .cmp tr, .cmp td { display: block; width: 100%; }
     .cmp tbody td { border: none; padding: 4px 16px; }
@@ -265,29 +265,23 @@
   <section class="block" id="kosten">
     <div class="sec-tag">Kosten &amp; Konditionen</div>
     <h2>Transparenter Rahmen.</h2>
-    <p>Ein durchgängiges Leistungsniveau — <strong>bis zu 100 Firmen-Recherchen pro Monat</strong>, aus denen Sie alle passenden Dossiers (plus knappe Grenzfälle) erhalten, inklusive individueller Texte, Follow-up-Vorlagen und CRM-Zugang. Kein Setup, keine versteckten Kosten. Drei Bindungs-Varianten:</p>
-    <div class="tiers">
-      <div class="tier">
-        <div class="t-name">Welcome</div>
-        <div class="t-q">bis zu 100 Recherchen / Monat</div>
-        <div class="t-lz">3 Monate · Kennenlern-Tarif</div>
-        <div class="t-sub">Einmalig, keine automatische Verlängerung</div>
-      </div>
+    <p>Erst testen, dann entscheiden: Jeder Interessent startet mit einem <strong>kostenlosen 4-Wochen-Zugang</strong> — 25 für Ihre Nische recherchierte Firmen, echt im System, ohne Kosten und ohne Verpflichtung. Wollen Sie danach weitermachen, läuft alles auf einem durchgängigen Leistungsniveau: <strong>bis zu 100 Firmen-Recherchen pro Monat</strong>, aus denen Sie alle passenden Dossiers (plus knappe Grenzfälle) erhalten, inklusive individueller Texte, Follow-up-Vorlagen und CRM-Zugang. Zwei Modelle, je nach dem, wie Sie das Risiko teilen wollen:</p>
+    <div class="tiers" style="grid-template-columns:repeat(2,1fr);">
       <div class="tier hot">
         <div class="t-badge">Empfohlen</div>
-        <div class="t-name">Standard</div>
+        <div class="t-name">Partner</div>
         <div class="t-q">bis zu 100 Recherchen / Monat</div>
-        <div class="t-lz">12 Monate</div>
-        <div class="t-sub">Der sanfte Anschluss nach dem Welcome Deal</div>
+        <div class="t-lz">690 € / Monat + Erfolgsbeteiligung</div>
+        <div class="t-sub">Je Abschluss aus einem gelieferten Lead: 1.000 / 2.000 / 3.500 € nach Auftragswert, je Chance einmalig. Wir setzen uns mit ans Risiko.</div>
       </div>
       <div class="tier">
-        <div class="t-name">Flex</div>
+        <div class="t-name">Planbar</div>
         <div class="t-q">bis zu 100 Recherchen / Monat</div>
-        <div class="t-lz">monatlich kündbar</div>
-        <div class="t-sub">Zum Ende des Folgemonats · volle Freiheit</div>
+        <div class="t-lz">2.490 € / Monat fix</div>
+        <div class="t-sub">Keine Erfolgsbeteiligung, keine Abrechnung je Abschluss. Volle Kalkulierbarkeit.</div>
       </div>
     </div>
-    <p class="price-note"><span class="price-big">Ab 1.490 € / Monat</span> zzgl. USt. — die konkrete Zuordnung (Tarif, Laufzeit, Volumen) stimmen wir im kurzen Gespräch auf Ihren Bedarf ab. Mehr als 100 Recherchen: auf Anfrage.</p>
+    <p class="price-note">Dazu einmalig <span class="price-big">990 €</span> Einrichtung (Setup &amp; Zielkunden-Analyse) zzgl. USt. Laufzeit 12 Monate, keine automatische Verlängerung um eine weitere feste Laufzeit; danach monatlich kündbar. Welches Modell zu Ihnen passt, klären wir im kurzen Gespräch. Mehr als 100 Recherchen: auf Anfrage.</p>
   </section>
 
   <!-- FAQ -->
@@ -317,7 +311,7 @@
       </details>
       <details>
         <summary>Wie schnell bekommen wir die ersten Dossiers?</summary>
-        <div class="ans"><p>In der Regel liegen die ersten fertigen Dossiers bereits in der ersten Woche bereit — ohne Projektphase. Sie nennen uns einmalig Zielbranche, Region und Tonalität (rund 15 Minuten), wir liefern.</p></div>
+        <div class="ans"><p>In der Regel liegen die ersten fertigen Dossiers bereits in der ersten Woche bereit — ohne Projektphase. Im kostenlosen 4-Wochen-Test sehen Sie das direkt an echten Firmen aus Ihrer Zielbranche. Sie nennen uns einmalig Zielbranche, Region und Tonalität (rund 15 Minuten), wir liefern.</p></div>
       </details>
       <details>
         <summary>Ist das DSGVO-konform?</summary>
@@ -348,16 +342,16 @@
         <div class="ans"><p>Das ist für uns das wichtigste Rückmeldesignal. Unpassende Leads oder falsche Daten melden Sie uns — wir justieren die Auswahl nach. Die mehrstufige Vorqualifizierung sorgt vorab dafür, dass schwache Firmen gar nicht erst zu Ihnen gelangen.</p></div>
       </details>
       <details>
-        <summary>Können wir das erst unverbindlich ansehen?</summary>
-        <div class="ans"><p>Gern. Wir erstellen Ihnen ein beispielhaftes Entscheider-Dossier zu Ihrer Zielgruppe und zeigen Ihnen das System in einer kurzen, persönlichen Demo. Danach entscheiden Sie in Ruhe.</p></div>
+        <summary>Können wir das erst unverbindlich testen?</summary>
+        <div class="ans"><p>Ja — sogar vier Wochen lang kostenlos. Wir richten Ihnen einen Testzugang für Ihre Zielbranche ein, Sie erhalten 25 fertig recherchierte Firmen und arbeiten echt im System. Ohne Kosten, ohne Verpflichtung. Wollen Sie danach weitermachen, übernehmen wir Ihren Zugang nahtlos — Ihre Leads bleiben erhalten, Sie starten nicht bei null.</p></div>
       </details>
     </div>
   </section>
 
   <!-- CTA -->
   <div class="cta-block">
-    <h2>Noch Fragen — oder ein Beispiel-Dossier?</h2>
-    <p>Lassen Sie uns 20 Minuten sprechen. Wir erstellen Ihnen ein Entscheider-Dossier zu Ihrer Zielgruppe und ordnen Nutzen und Konditionen konkret für Ihren Fall ein.</p>
+    <h2>Noch Fragen — oder gleich 4 Wochen testen?</h2>
+    <p>Lassen Sie uns 20 Minuten sprechen, oder starten Sie direkt mit einem kostenlosen 4-Wochen-Zugang zu echten Dossiers aus Ihrer Zielbranche. Nutzen und Konditionen ordnen wir konkret für Ihren Fall ein.</p>
     <div class="cta-row">
       <a href="https://calendar.app.google/tfr5qzHv1Mbe8hhE9" class="btn-main" target="_blank" rel="noopener">Termin buchen →</a>
       <a href="mailto:connect@scaleiq-consulting.de" class="btn-ghost">connect@scaleiq-consulting.de</a>
